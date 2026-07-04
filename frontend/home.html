@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Water Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <h2>Water Intake Tracker</h2>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <p>Your weight (kg):</p>
+    <input type="number" id="weight">
+    <button id="setWeightBtn">Next</button>
+    <button id="updateWeightBtn">Update Weight</button>
+
+    <p id="recommendation">Enter your weight to see water recommendation</p>
+
+    <h3>Add Daily Intake</h3>
+    <select id="intakeType">
+        <option value="glass">Glass</option>
+        <option value="bottle">Bottle</option>
+    </select>
+    <input type="number" id="manualML" placeholder="Enter ml">
+    <button onclick="addIntake()">Add Intake</button>
+
+    <h3>Daily Records</h3>
+    <ul id="entries"></ul>
+
+    <div class="progress-bar">
+        <div class="progress-bar-fill" id="progressFill">0%</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

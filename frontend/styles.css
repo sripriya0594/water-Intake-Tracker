@@ -1,0 +1,124 @@
+/* General body styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f7fa;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Headings */
+h2, h3 {
+    color: #00796b;
+}
+
+/* Inputs and selects */
+input, select, button {
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #00796b;
+    font-size: 14px;
+}
+
+/* Buttons */
+button {
+    background-color: #00796b;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #004d40;
+}
+
+/* Logout button */
+.logout-btn {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    background-color: #d32f2f;
+    color: white;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background-color: #9a0007;
+}
+
+/* Paragraphs for messages */
+#recommendation, #msg {
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+/* List of daily entries */
+#entries {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Progress bar */
+.progress-bar {
+    width: 100%;
+    background-color: #b2dfdb;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.progress-bar-fill {
+    height: 20px;
+    background-color: #00796b;
+    width: 0%;
+    text-align: center;
+    color: white;
+    line-height: 20px;
+}
+
+/* Form container for Register/Login */
+form {
+    max-width: 300px;
+    margin: 10px auto;
+    text-align: left;
+}
+
+/* Links */
+a {
+    color: #00796b;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Index page container */
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.container h2 {
+    font-size: 28px;
+}
+
+.container p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons in index page */
+.container .buttons a button {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* Header with Logout */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
